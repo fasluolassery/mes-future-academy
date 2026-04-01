@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><?= htmlspecialchars($pageTitle ?? APP_NAME) ?></title>
+    <meta name="description" content="MES Future Academy - Online school offering CBSE curriculum from Nursery to Class 12. Small batches, expert educators, personalised attention.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="<?= APP_URL ?>/assets/css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+</head>
+<body>
+
+<?php include VIEWS_PATH . '/layouts/header.php'; ?>
+
+<main>
+    <?= $content ?>
+</main>
+
+<?php include VIEWS_PATH . '/layouts/footer.php'; ?>
+
+<button class="scroll-top" aria-label="Scroll to top">↑</button>
+
+<script src="<?= APP_URL ?>/assets/js/main.js"></script>
+</body>
+</html>

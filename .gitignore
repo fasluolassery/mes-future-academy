@@ -1,0 +1,34 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Dependencies
+/vendor/
+
+# Local databases
+/database/*.db
+/database/*.db-wal
+/database/*.db-shm
+/database/*.sqlite
+/database/*.sqlite3
+
+# Logs and runtime artifacts
+*.log
+*.pid
+php-errors.log
+.phpunit.result.cache
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Local tool settings
+/.claude/
+
+# Local dev scripts
+/setup-laragon.bat
+/start-server.bat
